@@ -1,0 +1,27 @@
+class SchoolUser:
+    
+    def get_role(self) -> None:
+        print("I am a school user.")
+
+class Student(SchoolUser):
+    
+    def get_role(self) -> None:
+        print("I am a student.")
+
+class Teacher(SchoolUser):
+    
+    def get_role(self) -> None:
+        print("I am a teacher.")
+
+def main() -> None:
+    
+    student = Student()
+    teacher = Teacher()
+
+    users = [student, teacher]
+
+    for user in users:
+        user.get_role()
+
+if __name__ == "__main__":
+    main()
