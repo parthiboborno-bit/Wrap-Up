@@ -1,0 +1,11 @@
+browser_history = []
+browser_history.append("https://www.google.com")
+browser_history.append("https://www.github.com")
+browser_history.append("https://www.facebook.com")
+browser_history.append("https://www.instagram.com")
+print("Current Browser History:", browser_history)
+
+browser_history.pop()
+print("Stack After First Pop", browser_history)
+browser_history.pop()
+print("Stack After Second Pop", browser_history)
